@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>ÔnIT · Nhập môn Công nghệ thông tin</title>
+  <link rel="icon" href="src/logo.svg">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#quiz"><img src="src/logo.svg" alt="" width="38" height="38">Ôn<b>IT</b></a>
+      <nav id="nav" aria-label="Điều hướng chính"></nav>
+      <label class="search" id="search">
+        <span data-icon="search"></span>
+        <input id="query" type="search" autocomplete="off" placeholder="Tìm kiếm câu hỏi..." aria-label="Tìm kiếm câu hỏi, bài học hoặc tài liệu">
+        <kbd>/</kbd>
+      </label>
+      <span class="offline" title="Mọi tính năng đều chạy trên máy"><i></i>Ngoại tuyến</span>
+    </div>
+  </header>
+  <main class="wrap" id="main"></main>
+  <noscript>Hãy bật JavaScript để ôn tập trên máy.</noscript>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="toast" role="status"></div>
+  <script src="src/catalog.js"></script>
+  <script src="content/intro.js"></script>
+  <script src="content/data.js"></script>
+  <script src="content/cpu.js"></script>
+  <script src="content/os.js"></script>
+  <script src="content/network.js"></script>
+  <script src="content/is.js"></script>
+  <script src="content/se.js"></script>
+  <script src="content/pages.js"></script>
+  <script src="src/search.js"></script>
+  <script src="src/icons.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
